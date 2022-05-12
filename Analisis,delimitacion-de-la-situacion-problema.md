@@ -1,0 +1,2 @@
+### Analisis,delimitacion de la situacion problema
+la recopilación del material: Cómo queríamos reutilizar materiales, la limitación de la búsqueda era que los materiales estaban en un estado en el cual se podría transformar de una camisa vieja una camisa nueva.
