@@ -1,0 +1,2 @@
+### Plantear posibles soluciones y elegir la mas adecuada, instruyendo el prototipo sucio de la clase anterior.
+De que diseño queríamos la blusa, que materiales usaríamos para esta, que diseño de los que hicimos nos gusto mas para llegar a un acuerdo de cual elegiríamos.
