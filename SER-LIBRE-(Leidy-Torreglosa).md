@@ -13,8 +13,8 @@ R/=Que lo estaban haciendo por el bien de nosotras aunque de todas maneras nos t
 R/=El derecho a la libertad de expresión 
 − ¿Qué derecho(s) debe(n) prevalecer? 
 R/=El derecho a la expresión.
-#Libertad de Pensamiento.
-#El Derecho a Reunirse en Público. 
-#El Derecho a la Democracia.
+<Libertad de Pensamiento.
+<El Derecho a Reunirse en Público. 
+<El Derecho a la Democracia.
 #Seguridad Social. 
 #Los Derechos de los Trabajadores.
